@@ -27,3 +27,4 @@
    ```bash
    git clone https://github.com/jmunoz081010-blip/Conversor-de-monedas.git
    cd Conversor-de-monedas
+   py Conversor.py
