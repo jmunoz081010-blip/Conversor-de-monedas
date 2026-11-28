@@ -20,9 +20,6 @@
 - Librerías nativas de Python: `os`, `sys`, `subprocess`, `importlib`
 
 ---
-
-## 📥 Instalación y Uso
-
 ## 📥 Instalación y Uso
 
 1. **Descarga el proyecto directamente en tu Escritorio:**
