@@ -23,8 +23,22 @@
 
 ## 📥 Instalación y Uso
 
-1. **Clona este repositorio:**
+## 📥 Instalación y Uso
+
+1. **Descarga el proyecto directamente en tu Escritorio:**
+   * **En Windows (PowerShell o CMD):**
+     ```bash
+     cd "$env:USERPROFILE\Desktop"
+     git clone [https://github.com/jmunoz081010-blip/Conversor-de-monedas.git](https://github.com/jmunoz081010-blip/Conversor-de-monedas.git)
+     cd Conversor-de-monedas
+     ```
+   * **En Mac o Linux:**
+     ```bash
+     cd ~/Desktop
+     git clone [https://github.com/jmunoz081010-blip/Conversor-de-monedas.git](https://github.com/jmunoz081010-blip/Conversor-de-monedas.git)
+     cd Conversor-de-monedas
+     ```
+
+2. **Ejecuta el programa:**
    ```bash
-   git clone https://github.com/jmunoz081010-blip/Conversor-de-monedas.git
-   cd Conversor-de-monedas
    py Conversor.py
