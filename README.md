@@ -25,5 +25,5 @@
 
 1. **Clona este repositorio:**
    ```bash
-   git clone [https://github.com/jmunoz081010-blip/Conversor-de-monedas.git](https://github.com/jmunoz081010-blip/Conversor-de-monedas.git)
+   git clone https://github.com/jmunoz081010-blip/Conversor-de-monedas.git
    cd Conversor-de-monedas
