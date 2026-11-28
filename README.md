@@ -29,13 +29,13 @@
    * **En Windows (PowerShell o CMD):**
      ```bash
      cd "$env:USERPROFILE\Desktop"
-     git clone [https://github.com/jmunoz081010-blip/Conversor-de-monedas.git](https://github.com/jmunoz081010-blip/Conversor-de-monedas.git)
+     git clone https://github.com/jmunoz081010-blip/Conversor-de-monedas.git
      cd Conversor-de-monedas
      ```
    * **En Mac o Linux:**
      ```bash
      cd ~/Desktop
-     git clone [https://github.com/jmunoz081010-blip/Conversor-de-monedas.git](https://github.com/jmunoz081010-blip/Conversor-de-monedas.git)
+     git clone https://github.com/jmunoz081010-blip/Conversor-de-monedas.git
      cd Conversor-de-monedas
      ```
 
